@@ -10,7 +10,7 @@
 html, body { margin: 0; min-height: 100%; }
 body {
   font-family: 'Open Sans', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-  background: #fafafa;
+  background: #646464;
   color: #111;
 }
 a { color: inherit; text-decoration: none; }
