@@ -174,7 +174,7 @@ export default function Page() {
       <section className="content">
         {/* Topbar mit Suche & Refresh */}
         <header className="topbar">
-          <h1 className="app-title">RSS Web Reader</h1>
+          <h1 className="app-title">RSS Web Reader - For easy Reading</h1>
           <input
             placeholder="Suche im Titel/Teaser…"
             value={q}
